@@ -1,0 +1,10 @@
+{
+  "contracts/DzContract.sol": {
+    "__sources__": {
+      "contracts/DzContract.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\ncontract DzContract {\r\n\r\n    event Message(string text);\r\n\r\n    constructor() {\r\n        emit Message(\"Hello World!\");\r\n    }\r\n}",
+        "file": "contracts/DzContract.sol"
+      }
+    }
+  }
+}

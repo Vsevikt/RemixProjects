@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.39+commit.ce47f2c8"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/FirstContract.sol": "Fir"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/FirstContract.sol": {
+			"keccak256": "0x5d70a060c61763f61fc3e0641c358e62b82bfdee28ba0a04ab946e3a40b067ec",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://d8e3fe4b2f58aa3a718a7cf0b7560813cb3a75d995fbf1416999856d7b136304",
+				"dweb:/ipfs/QmeHhqvNM58TeEKD3jZbwSngX99zLMpTNUSc9TqELZA116"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,10 @@
+{
+  "contracts/FirstContract.sol": {
+    "__sources__": {
+      "contracts/FirstContract.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\ncontract FirstContract {\r\n    event LogStr(string);\r\n\r\n    constructor() {\r\n        //рядковий коментар\r\n        /*\r\n        блочний коментар, коментар в рядку\r\n        */\r\n        emit LogStr(\"Hello Solidity\");\r\n    }\r\n}",
+        "file": "contracts/FirstContract.sol"
+      }
+    }
+  }
+}

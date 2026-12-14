@@ -1,0 +1,48 @@
+{
+	"deploy": {
+		"VM:-": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"main:1": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"sepolia:11155111": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"Custom": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		}
+	},
+	"data": {
+		"bytecode": {
+			"functionDebugData": {},
+			"generatedSources": [],
+			"linkReferences": {},
+			"object": "6080604052348015600e575f5ffd5b50603e80601a5f395ff3fe60806040525f5ffdfea2646970667358221220c65d910325ac4fe2f83e1e8cbc4a4a027c023f25c01c2061ff010971555eadb964736f6c63430008270033",
+			"opcodes": "PUSH1 0x80 PUSH1 0x40 MSTORE CALLVALUE DUP1 ISZERO PUSH1 0xE JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP PUSH1 0x3E DUP1 PUSH1 0x1A PUSH0 CODECOPY PUSH0 RETURN INVALID PUSH1 0x80 PUSH1 0x40 MSTORE PUSH0 PUSH0 REVERT INVALID LOG2 PUSH5 0x6970667358 0x22 SLT KECCAK256 0xC6 TSTORE SWAP2 SUB 0x25 0xAC 0x4F 0xE2 0xF8 RETURNDATACOPY CLZ DUP13 0xBC BLOBBASEFEE BLOBBASEFEE MUL PUSH29 0x23F25C01C2061FF010971555EADB964736F6C63430008270033000000 ",
+			"sourceMap": "61:23:0:-:0;;;;;;;;;;;;;;;;;;;"
+		},
+		"deployedBytecode": {
+			"functionDebugData": {},
+			"generatedSources": [],
+			"immutableReferences": {},
+			"linkReferences": {},
+			"object": "60806040525f5ffdfea2646970667358221220c65d910325ac4fe2f83e1e8cbc4a4a027c023f25c01c2061ff010971555eadb964736f6c63430008270033",
+			"opcodes": "PUSH1 0x80 PUSH1 0x40 MSTORE PUSH0 PUSH0 REVERT INVALID LOG2 PUSH5 0x6970667358 0x22 SLT KECCAK256 0xC6 TSTORE SWAP2 SUB 0x25 0xAC 0x4F 0xE2 0xF8 RETURNDATACOPY CLZ DUP13 0xBC BLOBBASEFEE BLOBBASEFEE MUL PUSH29 0x23F25C01C2061FF010971555EADB964736F6C63430008270033000000 ",
+			"sourceMap": "61:23:0:-:0;;;;;"
+		},
+		"gasEstimates": {
+			"creation": {
+				"codeDepositCost": "12400",
+				"executionCost": "64",
+				"totalCost": "12464"
+			}
+		},
+		"methodIdentifiers": {}
+	},
+	"abi": []
+}

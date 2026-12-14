@@ -1,0 +1,11 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.39;
+
+contract DzContract {
+
+    event Message(string text);
+
+    constructor() {
+        emit Message("Hello World!");
+    }
+}

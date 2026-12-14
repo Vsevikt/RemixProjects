@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.39+commit.ce47f2c8"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "text",
+						"type": "string"
+					}
+				],
+				"name": "Message",
+				"type": "event"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/DzContract.sol": "DzContract"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/DzContract.sol": {
+			"keccak256": "0xc787e7d2a0a4b77bf6d0b2e2380ed46e23e25279d6b6abc7afe974362ba11fd0",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://aba9e8e075211beae831ed6d761b5a6d1254dc37b4125b949203d0b7d4ad19b3",
+				"dweb:/ipfs/QmYNGLVDCHn1e25jZPBttNB8VGyYqz66AscW1tKCRqrgov"
+			]
+		}
+	},
+	"version": 1
+}
