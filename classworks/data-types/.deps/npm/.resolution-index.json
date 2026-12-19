@@ -1,0 +1,10 @@
+{
+  "contracts/UnitintTypes.sol": {
+    "__sources__": {
+      "contracts/UnitintTypes.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\ncontract DzContract {\r\n    event LogUint(uint);\r\n    event LogInt(int);\r\n    \r\n    constructor() {\r\n        uint u = 10; //uint256\r\n        u = 1e77;\r\n        emit LogUint(u);\r\n        uint256 u256 = 1_000;\r\n        u256 = 1e9;\r\n        u256 = 1e18;\r\n        // uint256 = uint = 256 бітів\r\n        // 1 байт = 8 бітів 2^8 = 256 комб, Значення 0...255\r\n        // Формула кількості комбінацій: Кількість Біт ^ 2\r\n        uint8 u8;\r\n        uint16 u16; // 65 536 значень\r\n        uint24 u24; // 16 777 216\r\n        uint32 u32;\r\n        uint120 u120; // 1.3e36\r\n        //INT   \r\n        int i; // int256 = 2^256 = 1e77 кобінацій\r\n        int256 i256;\r\n        i = 1e77 / 2;\r\n        int8 i8 = 127; // 2^8біт = 256 кобінацій = -128...-1 0...127\r\n        i8 = -128;\r\n        i8 = 0x0;\r\n        emit LogInt(18);\r\n        u8 = 0xFF; //255 = 0xFF =\r\n        // 0...9 A...F // 0xF0 = 16\r\n        // 0xFFFFFF\r\n        u24 = 0xFFFFFF;\r\n        u16 = u8;\r\n        u16 = 258;\r\n        u8 = uint8(u16); //Переповнення, немає захисту\r\n        emit LogUint(u8);\r\n        u8 = 255;\r\n        unchecked {\r\n            u8 += 1;\r\n        }\r\n        bool b = true;\r\n    }\r\n}",
+        "file": "contracts/UnitintTypes.sol"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "contracts/SolidityFundamentals.sol": {
+    "__sources__": {
+      "contracts/SolidityFundamentals.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\ncontract SolidityFundamentals {\r\n    event LogVariable(string name, uint value);\r\n    event LogIntVariable(string name, int value);\r\n    event LogGasPrice(uint gasPrice);\r\n    event LogEtherUnits(string name, uint value);\r\n\r\n    constructor() {\r\n        uint8 catAge = 3;\r\n        uint16 u16 = 500;\r\n        uint24 u24 = 100_000;\r\n        uint32 u32 = 1_000_000;\r\n\r\n        emit LogVariable(\"catAge\", catAge);\r\n        emit LogVariable(\"u16\", u16);\r\n        emit LogVariable(\"u24\", u24);\r\n        emit LogVariable(\"u32\", u32);\r\n\r\n        int16 temperature = 50;\r\n        uint24 usersCount = 1_000_000;\r\n        uint96 tokenBalance = 10**27;\r\n        uint8 userAge = 80;\r\n        int8 rating = 50;\r\n\r\n        emit LogIntVariable(\"temperature\", temperature);\r\n        emit LogVariable(\"usersCount\", usersCount);\r\n        emit LogVariable(\"tokenBalance\", tokenBalance);\r\n        emit LogVariable(\"userAge\", userAge);\r\n        emit LogIntVariable(\"rating\", rating);\r\n\r\n        emit LogEtherUnits(\"wei\", 1 wei);\r\n        emit LogEtherUnits(\"gwei\", 1 gwei);\r\n        emit LogEtherUnits(\"ether\", 1 ether);\r\n\r\n        emit LogGasPrice(tx.gasprice);\r\n    }\r\n}",
+        "file": "contracts/SolidityFundamentals.sol"
+      }
+    }
+  }
+}
