@@ -1,0 +1,61 @@
+{
+	"deploy": {
+		"VM:-": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"main:1": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"sepolia:11155111": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		},
+		"Custom": {
+			"linkReferences": {},
+			"autoDeployLib": true
+		}
+	},
+	"data": {
+		"bytecode": {
+			"functionDebugData": {
+				"@_9": {
+					"entryPoint": null,
+					"id": 9,
+					"parameterSlots": 0,
+					"returnSlots": 0
+				}
+			},
+			"generatedSources": [],
+			"linkReferences": {},
+			"object": "6080604052348015600e575f5ffd5b505f6001905050603e8060205f395ff3fe60806040525f5ffdfea26469706673582212207034fb72e087276e404f77e43e6258084eea3517c62796c11058c55d4ef7917464736f6c63430008270033",
+			"opcodes": "PUSH1 0x80 PUSH1 0x40 MSTORE CALLVALUE DUP1 ISZERO PUSH1 0xE JUMPI PUSH0 PUSH0 REVERT JUMPDEST POP PUSH0 PUSH1 0x1 SWAP1 POP POP PUSH1 0x3E DUP1 PUSH1 0x20 PUSH0 CODECOPY PUSH0 RETURN INVALID PUSH1 0x80 PUSH1 0x40 MSTORE PUSH0 PUSH0 REVERT INVALID LOG2 PUSH5 0x6970667358 0x22 SLT KECCAK256 PUSH17 0x34FB72E087276E404F77E43E6258084EEA CALLDATALOAD OR 0xC6 0x27 SWAP7 0xC1 LT PC 0xC5 TSTORE 0x4E 0xF7 SWAP2 PUSH21 0x64736F6C6343000827003300000000000000000000 ",
+			"sourceMap": "61:74:0:-:0;;;86:46;;;;;;;;;;111:6;120:4;111:13;;100:32;61:74;;;;;;"
+		},
+		"deployedBytecode": {
+			"functionDebugData": {},
+			"generatedSources": [],
+			"immutableReferences": {},
+			"linkReferences": {},
+			"object": "60806040525f5ffdfea26469706673582212207034fb72e087276e404f77e43e6258084eea3517c62796c11058c55d4ef7917464736f6c63430008270033",
+			"opcodes": "PUSH1 0x80 PUSH1 0x40 MSTORE PUSH0 PUSH0 REVERT INVALID LOG2 PUSH5 0x6970667358 0x22 SLT KECCAK256 PUSH17 0x34FB72E087276E404F77E43E6258084EEA CALLDATALOAD OR 0xC6 0x27 SWAP7 0xC1 LT PC 0xC5 TSTORE 0x4E 0xF7 SWAP2 PUSH21 0x64736F6C6343000827003300000000000000000000 ",
+			"sourceMap": "61:74:0:-:0;;;;;"
+		},
+		"gasEstimates": {
+			"creation": {
+				"codeDepositCost": "12400",
+				"executionCost": "76",
+				"totalCost": "12476"
+			}
+		},
+		"methodIdentifiers": {}
+	},
+	"abi": [
+		{
+			"inputs": [],
+			"stateMutability": "nonpayable",
+			"type": "constructor"
+		}
+	]
+}

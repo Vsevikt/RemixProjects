@@ -40,6 +40,5 @@ contract DzContract {
         unchecked {
             u8 += 1;
         }
-        bool b = true;
     }
 }

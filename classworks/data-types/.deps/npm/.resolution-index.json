@@ -1,9 +1,28 @@
 {
+  "contracts/ArraysType.sol": {
+    "__sources__": {}
+  },
   "contracts/UnitintTypes.sol": {
     "__sources__": {
       "contracts/UnitintTypes.sol": {
-        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\ncontract DzContract {\r\n    event LogUint(uint);\r\n    event LogInt(int);\r\n    \r\n    constructor() {\r\n        uint u = 10; //uint256\r\n        u = 1e77;\r\n        emit LogUint(u);\r\n        uint256 u256 = 1_000;\r\n        u256 = 1e9;\r\n        u256 = 1e18;\r\n        // uint256 = uint = 256 бітів\r\n        // 1 байт = 8 бітів 2^8 = 256 комб, Значення 0...255\r\n        // Формула кількості комбінацій: Кількість Біт ^ 2\r\n        uint8 u8;\r\n        uint16 u16; // 65 536 значень\r\n        uint24 u24; // 16 777 216\r\n        uint32 u32;\r\n        uint120 u120; // 1.3e36\r\n        //INT   \r\n        int i; // int256 = 2^256 = 1e77 кобінацій\r\n        int256 i256;\r\n        i = 1e77 / 2;\r\n        int8 i8 = 127; // 2^8біт = 256 кобінацій = -128...-1 0...127\r\n        i8 = -128;\r\n        i8 = 0x0;\r\n        emit LogInt(18);\r\n        u8 = 0xFF; //255 = 0xFF =\r\n        // 0...9 A...F // 0xF0 = 16\r\n        // 0xFFFFFF\r\n        u24 = 0xFFFFFF;\r\n        u16 = u8;\r\n        u16 = 258;\r\n        u8 = uint8(u16); //Переповнення, немає захисту\r\n        emit LogUint(u8);\r\n        u8 = 255;\r\n        unchecked {\r\n            u8 += 1;\r\n        }\r\n        bool b = true;\r\n    }\r\n}",
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\ncontract DzContract {\r\n    event LogUint(uint);\r\n    event LogInt(int);\r\n    \r\n    constructor() {\r\n        uint u = 10; //uint256\r\n        u = 1e77;\r\n        emit LogUint(u);\r\n        uint256 u256 = 1_000;\r\n        u256 = 1e9;\r\n        u256 = 1e18;\r\n        // uint256 = uint = 256 бітів\r\n        // 1 байт = 8 бітів 2^8 = 256 комб, Значення 0...255\r\n        // Формула кількості комбінацій: Кількість Біт ^ 2\r\n        uint8 u8;\r\n        uint16 u16; // 65 536 значень\r\n        uint24 u24; // 16 777 216\r\n        uint32 u32;\r\n        uint120 u120; // 1.3e36\r\n        //INT   \r\n        int i; // int256 = 2^256 = 1e77 кобінацій\r\n        int256 i256;\r\n        i = 1e77 / 2;\r\n        int8 i8 = 127; // 2^8біт = 256 кобінацій = -128...-1 0...127\r\n        i8 = -128;\r\n        i8 = 0x0;\r\n        emit LogInt(18);\r\n        u8 = 0xFF; //255 = 0xFF =\r\n        // 0...9 A...F // 0xF0 = 16\r\n        // 0xFFFFFF\r\n        u24 = 0xFFFFFF;\r\n        u16 = u8;\r\n        u16 = 258;\r\n        u8 = uint8(u16); //Переповнення, немає захисту\r\n        emit LogUint(u8);\r\n        u8 = 255;\r\n        unchecked {\r\n            u8 += 1;\r\n        }\r\n    }\r\n}",
         "file": "contracts/UnitintTypes.sol"
+      }
+    }
+  },
+  "contracts/BoolType.sol": {
+    "__sources__": {
+      "contracts/BoolType.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\ncontract BoolType {\r\n    constructor() {\r\n        bool b = true;\r\n    }\r\n}",
+        "file": "contracts/BoolType.sol"
+      }
+    }
+  },
+  "contracts/ArraysTypes.sol": {
+    "__sources__": {
+      "contracts/ArraysTypes.sol": {
+        "content": "// SPDX-License-Identifier: MIT\r\npragma solidity ^0.8.39;\r\n\r\ncontract ArraysTypes {\r\n    uint[5] public arr2; // storage - стан смартконтракту\r\n    uint[] arr6;\r\n    uint[] arr8 = new uint[](3);\r\n    uint[] arr9 = [uint(10), 20, 30];\r\n    uint[] arr10 = uint[3]([uint(10), 20, 30]);\r\n    uint[] arr11;\r\n\r\n    event LogUint8Arr(uint8[3]);\r\n    event LogUintArr(uint[5]);\r\n    event LogUintDinamyc(uint[]);\r\n\r\n    constructor() {\r\n        // Масиви статичні і динамічні\r\n\r\n        // Статичні масиви:\r\n        uint8[3] memory arr1;\r\n        arr1[0] = 12;\r\n        emit LogUint8Arr(arr1);\r\n        arr2[0] = 10;\r\n        uint[5] storage arr3 = arr2;\r\n        arr3[1] = 20;\r\n        emit LogUintArr(arr2);\r\n        // Iніціалізація статичного масиву при створенні\r\n        // Solidity автоматично підбирає найменший тип даних масиву\r\n        // При ініціалізації.\r\n        // Щоб встановити потрібний тип в ініціалізуючому масиві\r\n        // можна зробити перетворення типу, для одного з елементів.\r\n        uint[3] memory arr4 = [uint(10), 20, 30];\r\n\r\n        //Динамічні масиви:\r\n        uint[] memory arr5;\r\n        // arr5[0]=12;\r\n        // arr5.push();\r\n        emit LogUintDinamyc(arr5);\r\n        arr6.push(10);\r\n        arr6.pop();\r\n        // arr6.push();\r\n        // push додає новий елемент в динамічний масив\r\n        // повертає посилання на доданий елемент\r\n        // можнна присвояти значення по триманому посиланню\r\n        arr6.push() = 100;\r\n        // delete встановлює дефолтне значення в певний позиції\r\n        delete arr6[0];\r\n        emit LogUintDinamyc(arr6);\r\n        //\r\n        uint[] memory arr7 = new uint[](3);\r\n        // arr7.push(10);\r\n        // arr7.pop();\r\n        emit LogUintDinamyc(arr7);\r\n        arr9.push(40);\r\n        emit LogUintDinamyc(arr9);\r\n        arr11 = new uint[](3);\r\n        arr11 = [uint(111), 222];\r\n        emit LogUintDinamyc(arr11);\r\n        arr11 = arr7;\r\n        emit LogUintDinamyc(arr7);\r\n        uint[] storage arr12 = arr11;\r\n        arr12.push(333);\r\n        // Заборонено присвоювати динамічний тип memory\r\n        // в посилання storage\r\n        // uint[] storage arr13 = arr7;\r\n        //\r\n        uint8[5] memory arr14 = [10, 20, 30];\r\n        for (uint i = 0; i < arr14.length; i++) {\r\n            emit LogUint(arr14[i]);\r\n            unchecked{\r\n                i++;\r\n            }\r\n        }\r\n    }\r\n    event LogUint(uint);\r\n}",
+        "file": "contracts/ArraysTypes.sol"
       }
     }
   }

@@ -1,0 +1,103 @@
+{
+	"compiler": {
+		"version": "0.8.39+commit.ce47f2c8"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "int256",
+						"name": "",
+						"type": "int256"
+					}
+				],
+				"name": "LogAverageTemperature",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "LogCountHotDaysTemperature",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "int256[7]",
+						"name": "",
+						"type": "int256[7]"
+					}
+				],
+				"name": "LogTemperature",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "bool[]",
+						"name": "",
+						"type": "bool[]"
+					}
+				],
+				"name": "LogTemperatureBool",
+				"type": "event"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/TemperatureTracker.sol": "TemperatureTracker"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/TemperatureTracker.sol": {
+			"keccak256": "0x939a521032546d0c03cc9e58bd7578aeaa2410b579a8f259da2e7a30f4415e5e",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://f38a48654bed385a411e41ad3d2f98b6d48c8c1627aba02f8ed6849c3ff9e3e2",
+				"dweb:/ipfs/QmZMq21MMRe6Luvhor5Ss9LSTsnb1iLQUKxDSacyfBJjx6"
+			]
+		}
+	},
+	"version": 1
+}

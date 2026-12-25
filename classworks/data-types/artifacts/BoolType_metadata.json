@@ -1,0 +1,51 @@
+{
+	"compiler": {
+		"version": "0.8.39+commit.ce47f2c8"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/BoolType.sol": "BoolType"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/BoolType.sol": {
+			"keccak256": "0x340ba7344c11bf5f8c8d2425669e49d4da98887d08f6d779b35adb38f8dce26b",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://234eed873e39db67b58ba8d00b3c91320791e9a22fa070b02af5ed4050cf5a47",
+				"dweb:/ipfs/QmaBvNjARNwUkxvushLtyKhzyWeQpUftnxJQBmMbfYDdFD"
+			]
+		}
+	},
+	"version": 1
+}
